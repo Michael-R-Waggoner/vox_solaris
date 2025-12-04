@@ -1,0 +1,12 @@
+/cs/home/mwaggone/vox_solaris/bam/target/release/deps/libwmidi-230955aa93e459a6.rmeta: /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/lib.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/byte.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/cc.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/error.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/midi_message.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/note.rs
+
+/cs/home/mwaggone/vox_solaris/bam/target/release/deps/libwmidi-230955aa93e459a6.rlib: /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/lib.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/byte.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/cc.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/error.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/midi_message.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/note.rs
+
+/cs/home/mwaggone/vox_solaris/bam/target/release/deps/wmidi-230955aa93e459a6.d: /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/lib.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/byte.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/cc.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/error.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/midi_message.rs /home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/note.rs
+
+/home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/lib.rs:
+/home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/byte.rs:
+/home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/cc.rs:
+/home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/error.rs:
+/home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/midi_message.rs:
+/home/mwaggone/.cargo/registry/src/index.crates.io-6f17d22bba15001f/wmidi-4.0.10/src/note.rs:

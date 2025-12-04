@@ -1,0 +1,1 @@
+{"rustc":12047664292709028906,"features":"[\"default\", \"std\"]","target":17755461189103365501,"profile":14094339167972473758,"path":12386680756771935302,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/wmidi-230955aa93e459a6/dep-lib-wmidi"}}],"rustflags":[],"metadata":8192883358058449181,"config":2202906307356721367,"compile_kind":0}
